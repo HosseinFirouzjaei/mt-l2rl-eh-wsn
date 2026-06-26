@@ -1,0 +1,31 @@
+# Author given-names use the initials from the published IEEE citation.
+# Expand them to full first names if you prefer (e.g. given-names: Hossein M.).
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "MT-L2RL: Multi-Task Lifelong Reinforcement Learning for Wireless Sensor Networks"
+authors:
+  - family-names: Firouzjaei
+    given-names: "H. M."
+  - family-names: Scaciota
+    given-names: "R."
+  - family-names: Samarakoon
+    given-names: "S."
+preferred-citation:
+  type: conference-paper
+  title: "Multi-Task Lifelong Reinforcement Learning for Wireless Sensor Networks"
+  authors:
+    - family-names: Firouzjaei
+      given-names: "H. M."
+    - family-names: Scaciota
+      given-names: "R."
+    - family-names: Samarakoon
+      given-names: "S."
+  collection-title: "2025 IEEE 36th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)"
+  conference:
+    name: "2025 IEEE 36th International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)"
+    city: Istanbul
+    country: TR
+  year: 2025
+  start: 1
+  end: 6
+  doi: "10.1109/PIMRC62392.2025.11274611"
